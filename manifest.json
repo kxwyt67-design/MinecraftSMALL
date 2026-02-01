@@ -1,0 +1,8 @@
+{
+  "name": "Mini Minecraft",
+  "short_name": "Minecraft",
+  "start_url": "index.html",
+  "display": "fullscreen",
+  "background_color": "#000000",
+  "theme_color": "#000000"
+}
